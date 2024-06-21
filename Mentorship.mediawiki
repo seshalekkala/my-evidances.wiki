@@ -1,0 +1,18 @@
+
+ 
+
+As a distinguished Software Development professional with a profound impact on individuals across various career stages within the software development landscape, I have dedicated myself to empowering others through targeted mentoring sessions. My expertise has guided several Graduate Students and Professionals in navigating the transition to software development roles, fostering a sustainable work-life balance, and staying on top of the latest industry trends, particularly within the dynamic field of telecommunications. Leveraging my significant background in leading projects that have generated multi-billion-dollar revenues, I emphasize the critical skill of interpreting customer requirements with precision and translating them into effective design solutions. These mentoring engagements are tailored to equip professionals with the tools and insights necessary to excel and evolve in their careers. I have successfully completed over 120 mentoring sessions and have attached references from my mentees on how my mentoring session helped them grow in their respective careers.
+
+Mentoring Profile - https://www.criya.site/p/e844caa4-286f-4222-8fed-e7f83a7a628c
+
+ 
+
+ 
+
+Evidence1: During the period of 2014 – 2016, I had the opportunity to provide mentorship to Priyanka in her role as an Entry Level Software Engineer at Ericsson, a pivotal phase after her graduate studies. My guidance was instrumental in helping her grasp the intricacies of Ericsson's IP operating system's architecture. In her formative six months, I facilitated her professional development through a structured series of knowledge transfer sessions. Together, we navigated the complexities of making design trade-offs for the management framework she was contributing to, ensuring the adoption of a practical and effective design approach. This foundation not only enabled successful execution on her part but also played a significant role in her accelerated advancement, culminating in a promotion within her first two years of tenure. 
+
+TODO: screenshots
+
+Evidence2: Met Varaha, a Mid-Level Software Engineer, during one of my mentoring sessions after he sought assistance with a Telecommunications project he had been tasked with. Through our interactions, I highlighted the significance of Quality of Service (QoS) and mentored him in identifying the appropriate QoS characteristics relevant to his project. My mentorship contributed to the sucessful execution and completion of his project, which subsequently played a pivotal role in securing the promotion he had been aspiring for. Our mentor-mentee relationship has since grown more strong because of this collaboration.
+
+TODO: screenshots
